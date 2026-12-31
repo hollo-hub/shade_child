@@ -1,0 +1,1 @@
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');const kind=button.dataset.filter;document.querySelectorAll('.project').forEach(card=>card.classList.toggle('hidden',kind!=='all'&&card.dataset.kind!==kind));}));
